@@ -77,7 +77,7 @@
     <span style="white-space: nowrap;"><br/></span>
 </p>
 <p>
-    <span style="white-space: nowrap;"><br/></span>
+    <span style="white-space: nowrap;">交流qq群：304668217</span>
 </p>
 <p>
     <br/>
