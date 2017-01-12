@@ -174,7 +174,7 @@
     <span style="background:#D9D9D9">###&nbsp; sftp </span><span style="font-family:宋体;background:#D9D9D9">主机存放对应的包目录</span> <span style="font-family: 宋体;color:red;background:#D9D9D9">不需要配置</span><span style="background:#D9D9D9">&nbsp; ###</span>
 </p>
 <p>
-    <span style="background:#D9D9D9">SFTP_FILE_DIR=/root/.jenkins/jobs/bqjr7101/workspace/target</span>
+    <span style="background:#D9D9D9">SFTP_FILE_DIR=/root/.jenkins/jobs/jenkins_project_name1/workspace/target</span>
 </p>
 <p>
     <span>&nbsp;</span>
