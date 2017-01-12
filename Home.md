@@ -2,7 +2,7 @@
     <br/>
 </p>
 <p>
-    <span style="white-space: nowrap;">简介：此shell发布平台配合jenkins 发布，实现各类容器代码的发布包括切不局限于weblogic/websphere/tomcat/等。也可以发布php等类似的代码、相比ansible或者salt更加轻量级且可以更加自己需要进行开发。目前实现功能有：自动发布、自动回滚、服务管理等。</span>
+    <span style="white-space: nowrap;">简介：此shell发布平台配合jenkins 发布，实现各类容器代码的发布包括切不局限于weblogic/websphere/tomcat/等。也可以发布php等类似的代码、相比ansible或者salt更加轻量级且可以根据自己需要进行开发。目前实现功能有：自动发布、自动回滚、服务管理等。</span>
 </p>
 <p>
     <span style="white-space: nowrap;">对应单个应用的发布，简单直接、安装方便、调试简单。</span>
