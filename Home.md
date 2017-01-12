@@ -83,130 +83,53 @@
     <br/>
 </p>
 <p>
-    <br/>
+    简易安装：
+</p>
+<p>
+    <span style="white-space: nowrap;">客户端：</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install mysql</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install expect</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install openssh-clients</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install zip unzip</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">## 备份目录需要自己创建一个</span>
+</p>
+<p></p>
+<p>
+    <span style="white-space: nowrap;">服务端：</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install expect</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install openssh-clients</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install zip unzip</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install svn</span>
+</p>
+<p>
+    <span style="white-space: nowrap;">yum -y install dos2unix</span>
 </p>
 <h5>
-    <span style="font-family:宋体">配置</span> <span>appdetailconfig.conf </span><span style="font-family:宋体">文件</span>
+    <span style="font-size:14px;font-family:&#39;Calibri&#39;,sans-serif">&nbsp;<span>appdetailconfig.conf &nbsp;需要配置</span></span>
 </h5>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">#########&nbsp; </span><span style="font-family:宋体;background:#D9D9D9">增量包</span><span style="background:#D9D9D9"> 7101 increment&nbsp;&nbsp; ###########</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_netname[1]=hexinbqjr</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_pkgname[1]=bqjr.war</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_backupdir[1]=/home/weblogic/backupapp</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_apptype[1]=weblogic</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_ipaddress[1]=10.29.1.56</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_appdir[1]=/bqhexin/bqjr7101/bqjr</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_port[1]=7101</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_user[1]=weblogic</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_upgradetype[1]=increment</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_iscoverconfigfile[1]=false</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_startuptime[1]=300</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_processname[1]=AdminServer7101</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_chinaname[1]=bqjr_hexin</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_startbasepath[1]=/home/weblogic/Oracle/Middleware/Oracle_Home/user_projects/domains/domain7101/</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_cachepath[1]=servers/AdminServer7101/tmp/_WL_user/bqjr</span>
-</p>
-<p style="text-indent:28px">
-    <span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_url[1]=http://10.29.1.56:7101/bqjr/</span>
-</p>
 <p>
-    <span>&nbsp;</span>
-</p>
-<p>
-    <span style="font-family:宋体">上面是</span><span>bqjr-7101</span><span style="font-family:宋体">增量升级配置，说明如下：</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT_10.29.1.56_netname[1]=hexinbqjr</span><span style="font-family:宋体">”</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">bqjr-7101-INC-bqjr-UAT</span><span style="font-family:宋体">”</span> <span style="font-family: 宋体">就是发布脚本使用的第二个参数；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">10.29.1.56</span><span style="font-family:宋体">”</span> <span style="font-family: 宋体">是对应程序部署机器的</span><span>IP</span><span style="font-family:宋体">地址；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">netname</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">pkgname</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">backupdir</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">apptype</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">ipaddress</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">appdir</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">port</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">user</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">upgradetype</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">iscoverconfigfile</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">startuptime</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">processname</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">chinaname</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">startbasepath</span><span style="font-family:宋体">”、“</span><span style="background:#D9D9D9">cachepath</span><span style="font-family:宋体">”</span> <span style="font-family: 宋体">这些都是对应的配置项，分别说明如下</span><span>:</span>
-</p>
-<p>
-    <span>“<span style="background:#D9D9D9">netname</span>” </span><span style="font-family:宋体">自定义的网元名称，暂时保留，可以自定义；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">pkgname</span><span style="font-family:宋体">”对应的包名；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">backupdir</span><span style="font-family:宋体">”应用备份的目录；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">apptype</span><span style="font-family:宋体">”应用的类型，可以是</span><span>weblogic/tomcat/none</span><span style="font-family:宋体">，</span><span>none</span><span style="font-family:宋体">类型是不需要启动的应用类型；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">ipaddress</span><span style="font-family:宋体">”对应应用部署机器的</span><span>IP</span><span style="font-family:宋体">地址；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">appdir</span><span style="font-family:宋体">”对应应用部署的目录，如果是</span><span>tomcat</span><span style="font-family:宋体">类型应用，填写</span><span>tomcat</span><span style="font-family:宋体">家目录，如果是其他类型，则填写对应包解压的目录；</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">port</span><span style="font-family:宋体">”应用所占有的端口号</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">user</span><span style="font-family:宋体">”启动应用所用的用户</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">upgradetype</span><span style="font-family:宋体">”升级应用的类型，分别为</span><span>increment/full</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">iscoverconfigfile</span><span style="font-family:宋体">”是否覆盖配置文件，设置为</span><span>false/true</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">startuptime</span><span style="font-family:宋体">”应用启动时间单位是秒</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">processname</span><span style="font-family:宋体">”</span><span>weblogic </span><span style="font-family:宋体">启动对应应用的进程名字</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">chinaname</span><span style="font-family:宋体">”用于提示或者显示的一个名称</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">startbasepath</span><span style="font-family:宋体">”启动脚本所在的基目录</span>
-</p>
-<p>
-    <span style="font-family:宋体">“</span><span style="background:#D9D9D9">cachepath</span><span style="font-family:宋体">”缓存所在目录</span>
-</p>
-<p>
-    <span>&nbsp;</span>
+    <span style="font-size:14px;font-family:&#39;Calibri&#39;,sans-serif"><span><br/></span></span>
 </p>
 <h5>
-    <span>2.6.2.2</span><span style="font-family:宋体">、</span><span>allconnect.conf </span><span style="font-family:宋体">文件配置</span>
+    <span>allconnect.conf </span><span style="font-family:宋体">文件配置</span>
 </h5>
 <p>
     <span style="font-family:宋体">配置为：</span>
@@ -218,7 +141,7 @@
     <span>&nbsp;</span>
 </p>
 <h5>
-    <span>2.6.2.3</span><span style="font-family:宋体">、</span><span>sftp.conf </span><span style="font-family:宋体">文件配置</span>
+    <span>sftp.conf </span><span style="font-family:宋体">文件配置</span>
 </h5>
 <p>
     <span style="background:#D9D9D9">###&nbsp; sftp IP</span><span style="font-family:宋体;background:#D9D9D9">地址</span> <span style="font-family:宋体;color:red;background:#D9D9D9">配置为</span><span style="color:red;background:#D9D9D9">jenkins </span><span style="font-family:宋体;color:red;background:#D9D9D9">机器的</span><span style="color:red;background:#D9D9D9">IP</span><span style="font-family:宋体;color:red;background:#D9D9D9">地址</span><span style="background:#D9D9D9"> ###</span>
@@ -257,7 +180,7 @@
     <span>&nbsp;</span>
 </p>
 <h5>
-    <span>2.6.2.4</span><span style="font-family:宋体">、</span><span>db.conf </span><span style="font-family:宋体">文件配置</span>
+    <span>db.conf </span><span style="font-family:宋体">文件配置</span>
 </h5>
 <p>
     <span style="background:#D9D9D9">###&nbsp; </span><span style="font-family:宋体;background:#D9D9D9">数据库主机名</span><span style="background:#D9D9D9"> ####</span>
@@ -346,5 +269,3 @@
 <p>
     <br/>
 </p>
-
-
